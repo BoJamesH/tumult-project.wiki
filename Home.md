@@ -1,3 +1,7 @@
+Database Schema:
+![image](https://github.com/BoJamesH/tumult-project/assets/128858490/66ffc62a-7b32-4f80-809c-5b4529948490)
+
+Features:
 ## Servers
 - Users should be able to view all publicly created servers. ✅
 - Users should be able to create new servers. ✅
@@ -16,7 +20,7 @@
 - Users should be able to update messages they sent. ✔
 - Users should be able to delete messages they sent. ✔
 
-![image](https://github.com/BoJamesH/tumult-project/assets/128858490/66ffc62a-7b32-4f80-809c-5b4529948490)
+
 
 
 ## Reactions
