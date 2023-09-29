@@ -19,40 +19,26 @@
 ## <a name="database-schema"></a>Database Schema:
 ![image](https://github.com/BoJamesH/tumult-project/assets/128858490/66ffc62a-7b32-4f80-809c-5b4529948490)
 
-## <a name="features"></a>Features:
-### <a name="servers"></a>Servers
-- Users should be able to view all publicly created servers. ✅
-- Users should be able to create new servers. ✅
-- Users should be able to update servers they created. ✅
-- Users should be able to delete servers they created. ✅
-
-### <a name="channels"></a>Channels
-- Users should be able to view all public channels in a server. ✅
-- Users should be able to create new channels in a server they own. ✅
-- Users should be able to update channels they created. ✅
-- Users should be able to delete channels they created. ✅
-
-### <a name="messages"></a>Messages
-- Users should be able to view all messages in a channel. ✅
-- Users should be able to create new messages. ✅
-- Users should be able to update messages they sent. ✔
-- Users should be able to delete messages they sent. ✔
-
-### <a name="reactions"></a>Reactions
-- Users should be able to view all reactions on a message. ✅
-- Users should be able to add reactions to a message. ✅
-- Users should be able to remove their reaction(s) from a message. ✔
-
-### <a name="bonus-threads"></a>Bonus: Threads
-- Users should be able to view all threads within a channel. ❌
-- Users should be able to create a thread off of a message. ❌
-
-### <a name="bonus-direct-messages"></a>Bonus: Direct Messages
-- Users should be able to view all direct messages between them and another user. ☑
-- Users should be able to create new direct messages. ☑
-- Users should be able to update messages they sent. ☑
-- Users should be able to delete messages they sent. ☑
-
+<a name="features"></a>Features:
+<a name="servers"></a>Servers
+Users should be able to view all publicly created servers.
+Users should be able to create new servers.
+Users should be able to update servers they created.
+Users should be able to delete servers they created.
+<a name="channels"></a>Channels
+Users should be able to view all public channels in a server.
+Users should be able to create new channels in a server they own.
+Users should be able to update channels they created.
+Users should be able to delete channels they created.
+<a name="messages"></a>Messages
+Users should be able to view all messages in a channel.
+Users should be able to create new messages.
+Users should be able to update messages they sent.
+Users should be able to delete messages they sent.
+<a name="reactions"></a>Reactions
+Users should be able to view all reactions on a message.
+Users should be able to add reactions to a message.
+Users should be able to remove their reaction(s) from a message.
 ## <a name="user-story-rough-draft"></a>User Story Rough Draft
 
 ### <a name="user-registration-and-authentication"></a>User Registration and Authentication:
