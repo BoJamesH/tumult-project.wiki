@@ -29,7 +29,7 @@
 - **As a user**, I need to be able to **add my reactions to a message**.
 - **As a user**, I should have the option to **remove my reaction(s) from a message**.
 
-### Bonus Features, ComingSoonTm:
+### Bonus Features:
 - **As a user**, I want to **access all direct messages between me and another user** (if the direct messages feature is enabled).
 - **As a user**, I should be able to **initiate new direct messages** (if the direct messages feature is enabled).
 - **As a direct message sender**, I need to be able to **edit messages I've sent** (if the direct messages feature is enabled).
