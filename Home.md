@@ -1,3 +1,6 @@
+Welcome to the Tumult Wiki!
+
+
 # Table of Contents
 1. [Database Schema](#database-schema)
 2. [Features](#features)
