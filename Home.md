@@ -13,7 +13,7 @@
    - [Channel Management](#channel-management)
    - [Message Handling](#message-handling)
    - [Reactions](#reactions-1)
-   - [Bonus Features]
+   - [Bonus Features](#bonus-features)
    - [Real-Time Communication](#real-time-communication)
 
 ## <a name="database-schema"></a>Database Schema:
