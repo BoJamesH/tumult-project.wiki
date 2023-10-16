@@ -7,13 +7,13 @@
    - [Reactions](#reactions)
    - [Bonus: Threads](#bonus-threads)
    - [Bonus: Direct Messages](#bonus-direct-messages)
-3. [User Story Rough Draft](#user-story-rough-draft)
+3. [User Stories](#user-story-)
    - [User Registration and Authentication](#user-registration-and-authentication)
    - [Server Management](#server-management)
    - [Channel Management](#channel-management)
    - [Message Handling](#message-handling)
    - [Reactions](#reactions-1)
-   - [Bonus Features (if applicable)](#bonus-features-if-applicable)
+   - [Bonus Features]
    - [Real-Time Communication](#real-time-communication)
 
 ## <a name="database-schema"></a>Database Schema:
